@@ -1,4 +1,7 @@
-"""Write the forgotten-password excuse to entry.txt."""
+"""Write the forgotten-password excuse to entry.txt.
+
+The entry line is 134 characters, within the 140-character limit.
+"""
 
 import os
 from pathlib import Path
